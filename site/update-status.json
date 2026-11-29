@@ -1,27 +1,27 @@
 {
-  "checked": "2026-11-28",
-  "checkedAt": "2026-11-28T15:44:58+08:00",
+  "checked": "2026-11-29",
+  "checkedAt": "2026-11-29T15:23:41+08:00",
   "sources": {
     "BDI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-11-27",
       "previousPeriod": "2026-11-27",
       "verifiedPeriod": "2026-11-27"
     },
     "BCI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-11-27",
       "previousPeriod": "2026-11-27",
       "verifiedPeriod": "2026-11-27"
     },
     "BPI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-11-27",
       "previousPeriod": "2026-11-27",
       "verifiedPeriod": "2026-11-27"
     },
     "BSI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-11-27",
       "previousPeriod": "2026-11-27",
       "verifiedPeriod": "2026-11-27"
@@ -39,7 +39,7 @@
       "previousPeriod": "2026-10",
       "period": "2026-10",
       "verifiedPeriod": null,
-      "temporaryFailureDays": 1
+      "temporaryFailureDays": 2
     },
     "china": {
       "result": "unchanged",
@@ -107,9 +107,11 @@
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對"
     },
     "新興": {
-      "result": "unchanged",
-      "period": null,
+      "result": "error",
+      "message": "ValueError: Sincere type rows and summary unavailable",
+      "temporary": false,
       "previousPeriod": null,
+      "period": null,
       "verifiedPeriod": null,
       "vesselCount": 15,
       "previousVesselCount": 15,
@@ -125,18 +127,22 @@
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對"
     },
     "四維航": {
-      "result": "unchanged",
-      "period": null,
+      "result": "error",
+      "message": "ValueError: Fleet category absent from source",
+      "temporary": false,
       "previousPeriod": null,
+      "period": null,
       "verifiedPeriod": null,
       "vesselCount": 25,
       "previousVesselCount": 25,
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對"
     },
     "正德": {
-      "result": "unchanged",
-      "period": null,
+      "result": "error",
+      "message": "ValueError: Franbo roster does not match official vessel count",
+      "temporary": false,
       "previousPeriod": null,
+      "period": null,
       "verifiedPeriod": null,
       "vesselCount": 17,
       "previousVesselCount": 17,
