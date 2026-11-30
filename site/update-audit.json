@@ -1,30 +1,30 @@
 {
-  "checked": "2026-11-29",
-  "checkedAt": "2026-11-29T15:23:41+08:00",
+  "checked": "2026-11-30",
+  "checkedAt": "2026-11-30T16:15:43+08:00",
   "sources": {
     "BDI": {
-      "result": "unchanged",
-      "period": "2026-11-27",
+      "result": "updated",
+      "period": "2026-11-30",
       "previousPeriod": "2026-11-27",
-      "verifiedPeriod": "2026-11-27"
+      "verifiedPeriod": "2026-11-30"
     },
     "BCI": {
-      "result": "unchanged",
-      "period": "2026-11-27",
+      "result": "updated",
+      "period": "2026-11-30",
       "previousPeriod": "2026-11-27",
-      "verifiedPeriod": "2026-11-27"
+      "verifiedPeriod": "2026-11-30"
     },
     "BPI": {
-      "result": "unchanged",
-      "period": "2026-11-27",
+      "result": "updated",
+      "period": "2026-11-30",
       "previousPeriod": "2026-11-27",
-      "verifiedPeriod": "2026-11-27"
+      "verifiedPeriod": "2026-11-30"
     },
     "BSI": {
-      "result": "unchanged",
-      "period": "2026-11-27",
+      "result": "updated",
+      "period": "2026-11-30",
       "previousPeriod": "2026-11-27",
-      "verifiedPeriod": "2026-11-27"
+      "verifiedPeriod": "2026-11-30"
     },
     "us": {
       "result": "unchanged",
@@ -39,7 +39,7 @@
       "previousPeriod": "2026-10",
       "period": "2026-10",
       "verifiedPeriod": null,
-      "temporaryFailureDays": 2
+      "temporaryFailureDays": 3
     },
     "china": {
       "result": "unchanged",
@@ -107,11 +107,9 @@
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對"
     },
     "新興": {
-      "result": "error",
-      "message": "ValueError: Sincere type rows and summary unavailable",
-      "temporary": false,
-      "previousPeriod": null,
+      "result": "unchanged",
       "period": null,
+      "previousPeriod": null,
       "verifiedPeriod": null,
       "vesselCount": 15,
       "previousVesselCount": 15,
@@ -127,22 +125,18 @@
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對"
     },
     "四維航": {
-      "result": "error",
-      "message": "ValueError: Fleet category absent from source",
-      "temporary": false,
-      "previousPeriod": null,
+      "result": "unchanged",
       "period": null,
+      "previousPeriod": null,
       "verifiedPeriod": null,
       "vesselCount": 25,
       "previousVesselCount": 25,
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對"
     },
     "正德": {
-      "result": "error",
-      "message": "ValueError: Franbo roster does not match official vessel count",
-      "temporary": false,
-      "previousPeriod": null,
+      "result": "unchanged",
       "period": null,
+      "previousPeriod": null,
       "verifiedPeriod": null,
       "vesselCount": 17,
       "previousVesselCount": 17,
