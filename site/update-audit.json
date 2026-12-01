@@ -1,45 +1,42 @@
 {
-  "checked": "2026-11-30",
-  "checkedAt": "2026-11-30T16:15:43+08:00",
+  "checked": "2026-12-02",
+  "checkedAt": "2026-12-02T00:01:13+08:00",
   "sources": {
     "BDI": {
       "result": "updated",
-      "period": "2026-11-30",
-      "previousPeriod": "2026-11-27",
-      "verifiedPeriod": "2026-11-30"
+      "period": "2026-12-01",
+      "previousPeriod": "2026-11-30",
+      "verifiedPeriod": "2026-12-01"
     },
     "BCI": {
       "result": "updated",
-      "period": "2026-11-30",
-      "previousPeriod": "2026-11-27",
-      "verifiedPeriod": "2026-11-30"
+      "period": "2026-12-01",
+      "previousPeriod": "2026-11-30",
+      "verifiedPeriod": "2026-12-01"
     },
     "BPI": {
       "result": "updated",
-      "period": "2026-11-30",
-      "previousPeriod": "2026-11-27",
-      "verifiedPeriod": "2026-11-30"
+      "period": "2026-12-01",
+      "previousPeriod": "2026-11-30",
+      "verifiedPeriod": "2026-12-01"
     },
     "BSI": {
       "result": "updated",
-      "period": "2026-11-30",
-      "previousPeriod": "2026-11-27",
-      "verifiedPeriod": "2026-11-30"
+      "period": "2026-12-01",
+      "previousPeriod": "2026-11-30",
+      "verifiedPeriod": "2026-12-01"
     },
     "us": {
-      "result": "unchanged",
-      "period": "2026-11-19",
+      "result": "updated",
+      "period": "2026-11-26",
       "previousPeriod": "2026-11-19",
-      "verifiedPeriod": "2026-11-19"
+      "verifiedPeriod": "2026-11-26"
     },
     "brazil": {
-      "result": "error",
-      "message": "HTTPError: HTTP Error 500: Internal Server Error",
-      "temporary": true,
-      "previousPeriod": "2026-10",
+      "result": "unchanged",
       "period": "2026-10",
-      "verifiedPeriod": null,
-      "temporaryFailureDays": 3
+      "previousPeriod": "2026-10",
+      "verifiedPeriod": "2026-10"
     },
     "china": {
       "result": "unchanged",
@@ -55,10 +52,12 @@
       "verifiedPeriod": "2026-10"
     },
     "hedland": {
-      "result": "unchanged",
-      "period": "2026-10",
+      "result": "review",
+      "message": "ReviewRequired: Port index unavailable; the directly accessible official report has not advanced",
+      "temporary": false,
       "previousPeriod": "2026-10",
-      "verifiedPeriod": "2026-10"
+      "period": "2026-10",
+      "verifiedPeriod": null
     },
     "vale": {
       "result": "unchanged",
