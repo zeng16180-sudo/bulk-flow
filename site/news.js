@@ -5,6 +5,7 @@
   if (!page) return;
 
   const data = window.FLOW_NEWS;
+  const auto = window.FLOW_NEWS_AUTO;
   const list = page.querySelector('#news-list');
   const filters = page.querySelector('#news-filters');
   const count = page.querySelector('#news-count');
@@ -14,7 +15,13 @@
     grain: '穀物與油籽',
     companies: '台灣航商',
   };
-  const items = [...(data?.items || [])].sort((a, b) => b.published.localeCompare(a.published));
+  const byURL = new Map();
+  for (const item of [...(auto?.items || []), ...(data?.items || [])]) {
+    byURL.set(item.url, item);
+  }
+  const items = [...byURL.values()]
+    .sort((a, b) => b.published.localeCompare(a.published))
+    .slice(0, 36);
   const formatDate = value => value.replaceAll('-', '/');
 
   function element(tag, text, className) {
@@ -32,7 +39,8 @@
     meta.append(date, element('span', categories[item.category]), element('span', item.source));
 
     const body = element('div');
-    body.append(element('h3', item.title), element('p', item.summary, 'news-summary'));
+    body.append(element('h3', item.title));
+    if (item.summary) body.append(element('p', item.summary, 'news-summary'));
     if (item.watch) {
       const note = element('p', '', 'news-observation');
       note.append(element('strong', '後續觀察'), '　' + item.watch);
@@ -64,7 +72,10 @@
     const first = items.at(-1).published;
     const latest = items[0].published;
     const span = first === latest ? formatDate(first) : formatDate(first) + '–' + formatDate(latest);
-    period.textContent = span + ' 發布 · ' + formatDate(data.checked) + ' 整理';
+    const checked = auto?.checked;
+    period.textContent = span + ' 發布' + (checked
+      ? ' · ' + formatDate(checked) + ' 自動查核'
+      : data?.checked ? ' · ' + formatDate(data.checked) + ' 整理' : '');
   }
 
   for (const [key, label] of [['all', '全部'], ...Object.entries(categories)]) {
