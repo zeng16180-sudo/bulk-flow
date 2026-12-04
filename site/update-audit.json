@@ -1,27 +1,27 @@
 {
-  "checked": "2026-12-03",
-  "checkedAt": "2026-12-03T18:52:28+08:00",
+  "checked": "2026-12-04",
+  "checkedAt": "2026-12-04T09:04:12+08:00",
   "sources": {
     "BDI": {
-      "result": "unchanged",
+      "result": "updated",
       "period": "2026-12-03",
       "previousPeriod": "2026-12-03",
       "verifiedPeriod": "2026-12-03"
     },
     "BCI": {
-      "result": "unchanged",
+      "result": "updated",
       "period": "2026-12-03",
       "previousPeriod": "2026-12-03",
       "verifiedPeriod": "2026-12-03"
     },
     "BPI": {
-      "result": "unchanged",
+      "result": "updated",
       "period": "2026-12-03",
       "previousPeriod": "2026-12-03",
       "verifiedPeriod": "2026-12-03"
     },
     "BSI": {
-      "result": "unchanged",
+      "result": "updated",
       "period": "2026-12-03",
       "previousPeriod": "2026-12-03",
       "verifiedPeriod": "2026-12-03"
