@@ -81,7 +81,8 @@
     "2026-07",
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
   ],
   "series": {
     "iron": [
@@ -166,7 +167,8 @@
       36463494.74,
       36043703.33,
       32860389.83,
-      35518770.85
+      35589159.85,
+      32708168.358
     ],
     "ironChina": [
       18016750.95,
@@ -250,14 +252,15 @@
       25453967.8,
       27591118.482,
       24898244.62,
-      24797879.0
+      24797879.0,
+      23543739.358
     ]
   },
   "displayStart": "2022-01",
-  "displayEnd": "2026-10",
+  "displayEnd": "2026-11",
   "unit": "metric tonnes",
   "source": "https://api-comexstat.mdic.gov.br/general?language=en",
-  "retrieved": "2026-11-09",
+  "retrieved": "2026-12-05",
   "reconciled2025Values": 60,
-  "note": "MDIC API re-queried 2020-2025 full calendar years and 2026 January-October on 2026-11-09; revisions replace previous non-missing data. Previously CSV-confirmed zeros retained. Other absent API rows remain null. Sea/via01, HS4 heading, metricKG/1000."
+  "note": "Comex Stat official API. HS 1001, 1005, 1201, 2601; maritime mode. Missing observations remain blank."
 }
