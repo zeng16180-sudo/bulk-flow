@@ -1,29 +1,29 @@
 {
-  "checked": "2026-12-05",
-  "checkedAt": "2026-12-05T15:42:32+08:00",
+  "checked": "2026-12-06",
+  "checkedAt": "2026-12-06T15:28:01+08:00",
   "sources": {
     "BDI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-12-04",
-      "previousPeriod": "2026-12-03",
+      "previousPeriod": "2026-12-04",
       "verifiedPeriod": "2026-12-04"
     },
     "BCI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-12-04",
-      "previousPeriod": "2026-12-03",
+      "previousPeriod": "2026-12-04",
       "verifiedPeriod": "2026-12-04"
     },
     "BPI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-12-04",
-      "previousPeriod": "2026-12-03",
+      "previousPeriod": "2026-12-04",
       "verifiedPeriod": "2026-12-04"
     },
     "BSI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-12-04",
-      "previousPeriod": "2026-12-03",
+      "previousPeriod": "2026-12-04",
       "verifiedPeriod": "2026-12-04"
     },
     "us": {
@@ -33,9 +33,9 @@
       "verifiedPeriod": "2026-11-26"
     },
     "brazil": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-11",
-      "previousPeriod": "2026-10",
+      "previousPeriod": "2026-11",
       "verifiedPeriod": "2026-11"
     },
     "china": {
@@ -60,12 +60,10 @@
       "verifiedPeriod": null
     },
     "vale": {
-      "result": "error",
-      "message": "HTTPError: HTTP Error 403: Forbidden",
-      "temporary": false,
-      "previousPeriod": "2026-Q3",
+      "result": "unchanged",
       "period": "2026-Q3",
-      "verifiedPeriod": null
+      "previousPeriod": "2026-Q3",
+      "verifiedPeriod": "2026-Q3"
     },
     "wasde": {
       "result": "error",
@@ -110,27 +108,22 @@
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對"
     },
     "新興": {
-      "result": "error",
-      "message": "ValueError: Sincere type rows and summary unavailable",
-      "temporary": false,
-      "previousPeriod": null,
+      "result": "unchanged",
       "period": null,
+      "previousPeriod": null,
       "verifiedPeriod": null,
       "vesselCount": 15,
       "previousVesselCount": 15,
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對"
     },
     "台航": {
-      "result": "error",
-      "message": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-      "temporary": true,
-      "previousPeriod": null,
+      "result": "unchanged",
       "period": null,
+      "previousPeriod": null,
       "verifiedPeriod": null,
       "vesselCount": 38,
       "previousVesselCount": 38,
-      "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對",
-      "temporaryFailureDays": 1
+      "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對"
     },
     "四維航": {
       "result": "unchanged",
@@ -142,11 +135,9 @@
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對"
     },
     "正德": {
-      "result": "error",
-      "message": "ValueError: Franbo roster does not match official vessel count",
-      "temporary": false,
-      "previousPeriod": null,
+      "result": "unchanged",
       "period": null,
+      "previousPeriod": null,
       "verifiedPeriod": null,
       "vesselCount": 17,
       "previousVesselCount": 17,
