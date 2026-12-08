@@ -1,36 +1,36 @@
 {
-  "checked": "2026-12-07",
-  "checkedAt": "2026-12-07T16:02:50+08:00",
+  "checked": "2026-12-08",
+  "checkedAt": "2026-12-08T18:54:23+08:00",
   "sources": {
     "BDI": {
-      "result": "unchanged",
-      "period": "2026-12-04",
+      "result": "updated",
+      "period": "2026-12-07",
       "previousPeriod": "2026-12-04",
-      "verifiedPeriod": "2026-12-04"
+      "verifiedPeriod": "2026-12-07"
     },
     "BCI": {
-      "result": "unchanged",
-      "period": "2026-12-04",
+      "result": "updated",
+      "period": "2026-12-07",
       "previousPeriod": "2026-12-04",
-      "verifiedPeriod": "2026-12-04"
+      "verifiedPeriod": "2026-12-07"
     },
     "BPI": {
-      "result": "unchanged",
-      "period": "2026-12-04",
+      "result": "updated",
+      "period": "2026-12-07",
       "previousPeriod": "2026-12-04",
-      "verifiedPeriod": "2026-12-04"
+      "verifiedPeriod": "2026-12-07"
     },
     "BSI": {
-      "result": "unchanged",
-      "period": "2026-12-04",
+      "result": "updated",
+      "period": "2026-12-07",
       "previousPeriod": "2026-12-04",
-      "verifiedPeriod": "2026-12-04"
+      "verifiedPeriod": "2026-12-07"
     },
     "us": {
-      "result": "unchanged",
-      "period": "2026-11-26",
+      "result": "updated",
+      "period": "2026-12-03",
       "previousPeriod": "2026-11-26",
-      "verifiedPeriod": "2026-11-26"
+      "verifiedPeriod": "2026-12-03"
     },
     "brazil": {
       "result": "unchanged",

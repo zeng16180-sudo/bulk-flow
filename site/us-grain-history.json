@@ -4,9 +4,9 @@
   "unit": "metric tonnes",
   "source": "https://agtransport.usda.gov/Exports/Grain-Inspections/sruw-w49i",
   "api": "https://agtransport.usda.gov/resource/sruw-w49i.json?%24select=date%2Cgrain%2Csum%28mt%29+as+metric_tons&%24where=date+between+%272021-01-01T00%3A00%3A00.000%27+and+%272026-11-10T23%3A59%3A59.999%27+AND+type_carrier_text%3D%27SHIP%27+AND+grain+in+%28%27WHEAT%27%2C%27CORN%27%2C%27SOYBEANS%27%29&%24group=date%2Cgrain&%24order=date%2Cgrain&%24limit=10000",
-  "retrieved": "2026-12-02",
+  "retrieved": "2026-12-08",
   "displayStart": "2022-01-01",
-  "displayEnd": "2026-11-26",
+  "displayEnd": "2026-12-03",
   "years": [
     2022,
     2023,
@@ -323,7 +323,8 @@
       "2026-11-05": 535611.0,
       "2026-11-12": 592111.0,
       "2026-11-19": 849613.0,
-      "2026-11-26": 491668.0
+      "2026-11-26": 491668.0,
+      "2026-12-03": 824286.0
     },
     "soy": {
       "2021-01-07": 1757432.0,
@@ -633,7 +634,8 @@
       "2026-11-05": 1722287.0,
       "2026-11-12": 1506259.0,
       "2026-11-19": 1453551.0,
-      "2026-11-26": 1031611.0
+      "2026-11-26": 1147658.0,
+      "2026-12-03": 1242883.0
     },
     "wheat": {
       "2021-01-07": 263914.0,
@@ -943,7 +945,8 @@
       "2026-11-05": 252306.0,
       "2026-11-12": 335354.0,
       "2026-11-19": 299760.0,
-      "2026-11-26": 72577.0
+      "2026-11-26": 84153.0,
+      "2026-12-03": 156373.0
     }
   },
   "scope": "FGIS export inspections, type_carrier_text='SHIP'; CORN / SOYBEANS / WHEAT; all destinations. Not export sales or all-carrier totals.",
