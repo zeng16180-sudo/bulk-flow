@@ -1,30 +1,30 @@
 {
-  "checked": "2026-12-09",
-  "checkedAt": "2026-12-09T19:16:14+08:00",
+  "checked": "2026-12-10",
+  "checkedAt": "2026-12-10T22:27:13+08:00",
   "sources": {
     "BDI": {
       "result": "updated",
-      "period": "2026-12-08",
-      "previousPeriod": "2026-12-07",
-      "verifiedPeriod": "2026-12-08"
+      "period": "2026-12-10",
+      "previousPeriod": "2026-12-08",
+      "verifiedPeriod": "2026-12-10"
     },
     "BCI": {
       "result": "updated",
-      "period": "2026-12-09",
-      "previousPeriod": "2026-12-07",
-      "verifiedPeriod": "2026-12-09"
+      "period": "2026-12-10",
+      "previousPeriod": "2026-12-09",
+      "verifiedPeriod": "2026-12-10"
     },
     "BPI": {
       "result": "updated",
-      "period": "2026-12-08",
-      "previousPeriod": "2026-12-07",
-      "verifiedPeriod": "2026-12-08"
+      "period": "2026-12-10",
+      "previousPeriod": "2026-12-08",
+      "verifiedPeriod": "2026-12-10"
     },
     "BSI": {
       "result": "updated",
-      "period": "2026-12-08",
-      "previousPeriod": "2026-12-07",
-      "verifiedPeriod": "2026-12-08"
+      "period": "2026-12-10",
+      "previousPeriod": "2026-12-08",
+      "verifiedPeriod": "2026-12-10"
     },
     "us": {
       "result": "unchanged",
@@ -67,7 +67,7 @@
     },
     "wasde": {
       "result": "error",
-      "message": "ValueError: Not an actual PDF",
+      "message": "HTTPError: HTTP Error 403: Forbidden",
       "temporary": false,
       "previousPeriod": "2026-11-10",
       "period": "2026-11-10",
@@ -99,7 +99,7 @@
       "detail": "日期為最近一筆逐船紀錄的維護日"
     },
     "中航": {
-      "result": "unchanged",
+      "result": "updated",
       "period": null,
       "previousPeriod": null,
       "verifiedPeriod": null,

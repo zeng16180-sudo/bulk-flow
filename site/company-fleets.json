@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-25",
+  "checked": "2026-12-10",
   "unit": "vessels",
   "bulkColumns": [
     "VLOC",
@@ -113,7 +113,7 @@
         null
       ],
       "basis": "官網未標示全船隊基準日",
-      "note": "官網具名船 13 艘。另列 7 艘船號新船，主表只計具名船。",
+      "note": "官網具名船 13 艘。另列 11 艘船號新船，主表只計具名船。",
       "url": "https://cmt.tw/ch/fleet/?mode=list",
       "label": "官方船隊列表",
       "sourceDate": null
