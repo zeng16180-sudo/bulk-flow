@@ -1,4 +1,4 @@
 commodity,report_date,season,imports_thousand_tonnes,previous_report_date,previous_vintage_imports_thousand_tonnes,previous_season_imports_thousand_tonnes,revision_thousand_tonnes,source,previous_source
-soy,2026-11-10,2026/27,191380,2026-10-09,190820,189390,560,https://www.usda.gov/oce/commodity/wasde/wasde1126.pdf#page=28,https://www.usda.gov/oce/commodity/wasde/wasde1026.pdf
-corn,2026-11-10,2026/27,201430,2026-10-09,203380,199610,-1950,https://www.usda.gov/oce/commodity/wasde/wasde1126.pdf#page=23,https://www.usda.gov/oce/commodity/wasde/wasde1026.pdf
-wheat,2026-11-10,2026/27,203850,2026-10-09,204800,222370,-950,https://www.usda.gov/oce/commodity/wasde/wasde1126.pdf#page=19,https://www.usda.gov/oce/commodity/wasde/wasde1026.pdf
+soy,2026-12-10,2026/27,191920,2026-11-10,191380,189550,540,https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf#page=28,https://www.usda.gov/oce/commodity/wasde/wasde1126.pdf
+corn,2026-12-10,2026/27,198850,2026-11-10,201430,200600,-2580,https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf#page=23,https://www.usda.gov/oce/commodity/wasde/wasde1126.pdf
+wheat,2026-12-10,2026/27,204210,2026-11-10,203850,222300,360,https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf#page=19,https://www.usda.gov/oce/commodity/wasde/wasde1126.pdf
