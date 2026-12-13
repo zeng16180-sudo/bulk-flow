@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-12",
-  "checkedAt": "2026-12-12T22:47:26+08:00",
+  "checked": "2026-12-13",
+  "checkedAt": "2026-12-13T21:26:45+08:00",
   "sources": {
     "BDI": {
       "result": "unchanged",
@@ -66,9 +66,9 @@
       "verifiedPeriod": "2026-Q3"
     },
     "wasde": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-12-10",
-      "previousPeriod": "2026-11-10",
+      "previousPeriod": "2026-12-10",
       "verifiedPeriod": "2026-12-10"
     },
     "bimco": {
@@ -124,7 +124,7 @@
       "vesselCount": 38,
       "previousVesselCount": 38,
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對",
-      "temporaryFailureDays": 2
+      "temporaryFailureDays": 3
     },
     "四維航": {
       "result": "unchanged",
