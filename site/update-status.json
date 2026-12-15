@@ -1,36 +1,36 @@
 {
-  "checked": "2026-12-14",
-  "checkedAt": "2026-12-14T22:00:37+08:00",
+  "checked": "2026-12-16",
+  "checkedAt": "2026-12-16T03:32:23+08:00",
   "sources": {
     "BDI": {
       "result": "updated",
-      "period": "2026-12-14",
-      "previousPeriod": "2026-12-11",
-      "verifiedPeriod": "2026-12-14"
+      "period": "2026-12-15",
+      "previousPeriod": "2026-12-14",
+      "verifiedPeriod": "2026-12-15"
     },
     "BCI": {
       "result": "updated",
-      "period": "2026-12-14",
-      "previousPeriod": "2026-12-11",
-      "verifiedPeriod": "2026-12-14"
+      "period": "2026-12-15",
+      "previousPeriod": "2026-12-14",
+      "verifiedPeriod": "2026-12-15"
     },
     "BPI": {
       "result": "updated",
-      "period": "2026-12-14",
-      "previousPeriod": "2026-12-11",
-      "verifiedPeriod": "2026-12-14"
+      "period": "2026-12-15",
+      "previousPeriod": "2026-12-14",
+      "verifiedPeriod": "2026-12-15"
     },
     "BSI": {
       "result": "updated",
-      "period": "2026-12-14",
-      "previousPeriod": "2026-12-11",
-      "verifiedPeriod": "2026-12-14"
+      "period": "2026-12-15",
+      "previousPeriod": "2026-12-14",
+      "verifiedPeriod": "2026-12-15"
     },
     "us": {
-      "result": "unchanged",
-      "period": "2026-12-03",
+      "result": "updated",
+      "period": "2026-12-10",
       "previousPeriod": "2026-12-03",
-      "verifiedPeriod": "2026-12-03"
+      "verifiedPeriod": "2026-12-10"
     },
     "brazil": {
       "result": "unchanged",
@@ -46,10 +46,10 @@
       "detail": "黃豆：中國海關／商務部官方轉載 · 鐵礦砂：中國海關／商務部官方轉載"
     },
     "steel": {
-      "result": "unchanged",
-      "period": "2026-10",
+      "result": "updated",
+      "period": "2026-11",
       "previousPeriod": "2026-10",
-      "verifiedPeriod": "2026-10"
+      "verifiedPeriod": "2026-11"
     },
     "hedland": {
       "result": "review",
@@ -124,7 +124,7 @@
       "vesselCount": 38,
       "previousVesselCount": 38,
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對",
-      "temporaryFailureDays": 4
+      "temporaryFailureDays": 5
     },
     "四維航": {
       "result": "unchanged",
