@@ -9,7 +9,7 @@
   "validation": {
     "note": "東方財富公開轉載。同一來源合併，排除週末，未補缺值。",
     "overlapChanged": [],
-    "previousLatest": "2026-12-14",
+    "previousLatest": "2026-12-15",
     "missingAgainstBDI": [
       "2022-01-28",
       "2022-01-31",
@@ -4902,6 +4902,10 @@
     {
       "date": "2026-12-15",
       "value": 5078.0
+    },
+    {
+      "date": "2026-12-16",
+      "value": 5033.0
     }
   ],
   "label": "海岬型指數"
