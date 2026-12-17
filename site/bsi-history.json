@@ -4,12 +4,12 @@
   "publisher": "Baltic Exchange",
   "provider": "Eastmoney",
   "sourceUrl": "https://data.eastmoney.com/cjsj/hyzs_list_EMI00107667.html",
-  "retrieved": "2026-12-16",
+  "retrieved": "2026-12-17",
   "frequency": "daily published observations",
   "validation": {
     "note": "東方財富公開轉載。同一來源合併，排除週末，未補缺值。",
     "overlapChanged": [],
-    "previousLatest": "2026-12-14",
+    "previousLatest": "2026-12-15",
     "missingAgainstBDI": [
       "2022-01-28",
       "2022-01-31",
@@ -4899,6 +4899,10 @@
     {
       "date": "2026-12-15",
       "value": 1950.0
+    },
+    {
+      "date": "2026-12-16",
+      "value": 1946.0
     }
   ],
   "label": "超輕便型指數"
