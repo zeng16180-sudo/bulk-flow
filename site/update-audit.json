@@ -1,30 +1,30 @@
 {
-  "checked": "2026-12-17",
-  "checkedAt": "2026-12-17T13:50:18+08:00",
+  "checked": "2026-12-18",
+  "checkedAt": "2026-12-18T13:18:56+08:00",
   "sources": {
     "BDI": {
       "result": "updated",
-      "period": "2026-12-16",
-      "previousPeriod": "2026-12-15",
-      "verifiedPeriod": "2026-12-16"
+      "period": "2026-12-17",
+      "previousPeriod": "2026-12-16",
+      "verifiedPeriod": "2026-12-17"
     },
     "BCI": {
-      "result": "unchanged",
-      "period": "2026-12-16",
+      "result": "updated",
+      "period": "2026-12-17",
       "previousPeriod": "2026-12-16",
-      "verifiedPeriod": "2026-12-16"
+      "verifiedPeriod": "2026-12-17"
     },
     "BPI": {
       "result": "updated",
-      "period": "2026-12-16",
-      "previousPeriod": "2026-12-15",
-      "verifiedPeriod": "2026-12-16"
+      "period": "2026-12-17",
+      "previousPeriod": "2026-12-16",
+      "verifiedPeriod": "2026-12-17"
     },
     "BSI": {
       "result": "updated",
-      "period": "2026-12-16",
-      "previousPeriod": "2026-12-15",
-      "verifiedPeriod": "2026-12-16"
+      "period": "2026-12-17",
+      "previousPeriod": "2026-12-16",
+      "verifiedPeriod": "2026-12-17"
     },
     "us": {
       "result": "unchanged",
@@ -60,10 +60,12 @@
       "verifiedPeriod": null
     },
     "vale": {
-      "result": "unchanged",
-      "period": "2026-Q3",
+      "result": "error",
+      "message": "HTTPError: HTTP Error 403: Forbidden",
+      "temporary": false,
       "previousPeriod": "2026-Q3",
-      "verifiedPeriod": "2026-Q3"
+      "period": "2026-Q3",
+      "verifiedPeriod": null
     },
     "wasde": {
       "result": "unchanged",
@@ -72,14 +74,11 @@
       "verifiedPeriod": "2026-12-10"
     },
     "bimco": {
-      "result": "error",
-      "message": "TimeoutError: The read operation timed out",
-      "temporary": true,
-      "previousPeriod": "2026-10-29",
+      "result": "unchanged",
       "period": "2026-10-29",
-      "verifiedPeriod": null,
-      "detail": "拆船量化版次 2026-01 · 交付量化版次 2026-10",
-      "temporaryFailureDays": 1
+      "previousPeriod": "2026-10-29",
+      "verifiedPeriod": "2026-10-29",
+      "detail": "拆船量化版次 2026-01 · 交付量化版次 2026-10"
     },
     "裕民": {
       "result": "unchanged",
@@ -109,9 +108,11 @@
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對"
     },
     "新興": {
-      "result": "unchanged",
-      "period": null,
+      "result": "error",
+      "message": "ValueError: Sincere type rows and summary unavailable",
+      "temporary": false,
       "previousPeriod": null,
+      "period": null,
       "verifiedPeriod": null,
       "vesselCount": 15,
       "previousVesselCount": 15,
@@ -127,7 +128,7 @@
       "vesselCount": 38,
       "previousVesselCount": 38,
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對",
-      "temporaryFailureDays": 6
+      "temporaryFailureDays": 7
     },
     "四維航": {
       "result": "unchanged",
@@ -139,9 +140,11 @@
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對"
     },
     "正德": {
-      "result": "unchanged",
-      "period": null,
+      "result": "error",
+      "message": "ValueError: Franbo roster does not match official vessel count",
+      "temporary": false,
       "previousPeriod": null,
+      "period": null,
       "verifiedPeriod": null,
       "vesselCount": 17,
       "previousVesselCount": 17,
