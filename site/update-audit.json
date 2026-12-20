@@ -1,29 +1,29 @@
 {
-  "checked": "2026-12-19",
-  "checkedAt": "2026-12-19T13:08:13+08:00",
+  "checked": "2026-12-20",
+  "checkedAt": "2026-12-20T12:57:33+08:00",
   "sources": {
     "BDI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-12-18",
-      "previousPeriod": "2026-12-17",
+      "previousPeriod": "2026-12-18",
       "verifiedPeriod": "2026-12-18"
     },
     "BCI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-12-18",
-      "previousPeriod": "2026-12-17",
+      "previousPeriod": "2026-12-18",
       "verifiedPeriod": "2026-12-18"
     },
     "BPI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-12-18",
-      "previousPeriod": "2026-12-17",
+      "previousPeriod": "2026-12-18",
       "verifiedPeriod": "2026-12-18"
     },
     "BSI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-12-18",
-      "previousPeriod": "2026-12-17",
+      "previousPeriod": "2026-12-18",
       "verifiedPeriod": "2026-12-18"
     },
     "us": {
@@ -66,12 +66,10 @@
       "verifiedPeriod": "2026-Q3"
     },
     "wasde": {
-      "result": "error",
-      "message": "HTTPError: HTTP Error 403: Forbidden",
-      "temporary": false,
-      "previousPeriod": "2026-12-10",
+      "result": "unchanged",
       "period": "2026-12-10",
-      "verifiedPeriod": null
+      "previousPeriod": "2026-12-10",
+      "verifiedPeriod": "2026-12-10"
     },
     "bimco": {
       "result": "unchanged",
@@ -126,7 +124,7 @@
       "vesselCount": 38,
       "previousVesselCount": 38,
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對",
-      "temporaryFailureDays": 8
+      "temporaryFailureDays": 9
     },
     "四維航": {
       "result": "unchanged",
