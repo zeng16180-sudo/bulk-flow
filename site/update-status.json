@@ -1,35 +1,35 @@
 {
-  "checked": "2026-12-22",
-  "checkedAt": "2026-12-22T14:43:10+08:00",
+  "checked": "2026-12-23",
+  "checkedAt": "2026-12-23T13:59:12+08:00",
   "sources": {
     "BDI": {
       "result": "updated",
-      "period": "2026-12-21",
-      "previousPeriod": "2026-12-18",
-      "verifiedPeriod": "2026-12-21"
+      "period": "2026-12-22",
+      "previousPeriod": "2026-12-21",
+      "verifiedPeriod": "2026-12-22"
     },
     "BCI": {
       "result": "updated",
-      "period": "2026-12-21",
-      "previousPeriod": "2026-12-18",
-      "verifiedPeriod": "2026-12-21"
+      "period": "2026-12-22",
+      "previousPeriod": "2026-12-21",
+      "verifiedPeriod": "2026-12-22"
     },
     "BPI": {
       "result": "updated",
-      "period": "2026-12-21",
-      "previousPeriod": "2026-12-18",
-      "verifiedPeriod": "2026-12-21"
+      "period": "2026-12-22",
+      "previousPeriod": "2026-12-21",
+      "verifiedPeriod": "2026-12-22"
     },
     "BSI": {
       "result": "updated",
-      "period": "2026-12-21",
-      "previousPeriod": "2026-12-18",
-      "verifiedPeriod": "2026-12-21"
+      "period": "2026-12-22",
+      "previousPeriod": "2026-12-21",
+      "verifiedPeriod": "2026-12-22"
     },
     "us": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-12-17",
-      "previousPeriod": "2026-12-10",
+      "previousPeriod": "2026-12-17",
       "verifiedPeriod": "2026-12-17"
     },
     "brazil": {
@@ -39,10 +39,10 @@
       "verifiedPeriod": "2026-11"
     },
     "china": {
-      "result": "unchanged",
-      "period": "黃豆 2026-10 · 鐵礦砂 2026-10",
+      "result": "updated",
+      "period": "黃豆 2026-11 · 鐵礦砂 2026-11",
       "previousPeriod": "黃豆 2026-10 · 鐵礦砂 2026-10",
-      "verifiedPeriod": "黃豆 2026-10 · 鐵礦砂 2026-10",
+      "verifiedPeriod": "黃豆 2026-11 · 鐵礦砂 2026-11",
       "detail": "黃豆：中國海關／商務部官方轉載 · 鐵礦砂：中國海關／商務部官方轉載"
     },
     "steel": {
@@ -66,12 +66,10 @@
       "verifiedPeriod": "2026-Q3"
     },
     "wasde": {
-      "result": "error",
-      "message": "HTTPError: HTTP Error 403: Forbidden",
-      "temporary": false,
-      "previousPeriod": "2026-12-10",
+      "result": "unchanged",
       "period": "2026-12-10",
-      "verifiedPeriod": null
+      "previousPeriod": "2026-12-10",
+      "verifiedPeriod": "2026-12-10"
     },
     "bimco": {
       "result": "unchanged",
@@ -108,11 +106,9 @@
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對"
     },
     "新興": {
-      "result": "error",
-      "message": "ValueError: Sincere type rows and summary unavailable",
-      "temporary": false,
-      "previousPeriod": null,
+      "result": "unchanged",
       "period": null,
+      "previousPeriod": null,
       "verifiedPeriod": null,
       "vesselCount": 15,
       "previousVesselCount": 15,
@@ -128,25 +124,21 @@
       "vesselCount": 38,
       "previousVesselCount": 38,
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對",
-      "temporaryFailureDays": 11
+      "temporaryFailureDays": 12
     },
     "四維航": {
-      "result": "error",
-      "message": "ValueError: Fleet category absent from source",
-      "temporary": false,
-      "previousPeriod": null,
+      "result": "unchanged",
       "period": null,
+      "previousPeriod": null,
       "verifiedPeriod": null,
       "vesselCount": 25,
       "previousVesselCount": 25,
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對"
     },
     "正德": {
-      "result": "error",
-      "message": "ValueError: Franbo roster does not match official vessel count",
-      "temporary": false,
-      "previousPeriod": null,
+      "result": "unchanged",
       "period": null,
+      "previousPeriod": null,
       "verifiedPeriod": null,
       "vesselCount": 17,
       "previousVesselCount": 17,

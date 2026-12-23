@@ -254,5 +254,22 @@
     "lastYearCumulativeTonnes": 1028173000.0,
     "reportedCumulativeYoY": 3.1,
     "title": "2026年10月全国进口重点商品量值表（人民币值）"
+  },
+  "2026-11": {
+    "period": "2026-11",
+    "tonnes": 109800000.0,
+    "source": "https://fdi.mofcom.gov.cn/come-datatongji-con.html?id=17121",
+    "sourceName": "中國海關／商務部官方轉載",
+    "sourceGroup": "china-official-tables",
+    "published": "2026-12-22",
+    "publishedType": "官方轉載日期",
+    "method": "reported_monthly_quantity",
+    "originalUnit": "萬噸",
+    "precisionNote": "依官方量值表原有精度",
+    "cumulativeTonnes": 1170230000.0,
+    "lastYearCumulativeTonnes": 1138596000.0,
+    "retrieved": "2026-12-23",
+    "reportedCumulativeYoY": 2.8,
+    "title": "2026年11月全国进口重点商品量值表（人民币值）"
   }
 }
