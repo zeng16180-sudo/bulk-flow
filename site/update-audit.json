@@ -1,30 +1,30 @@
 {
-  "checked": "2026-12-23",
-  "checkedAt": "2026-12-23T13:59:12+08:00",
+  "checked": "2026-12-24",
+  "checkedAt": "2026-12-24T14:01:13+08:00",
   "sources": {
     "BDI": {
       "result": "updated",
-      "period": "2026-12-22",
-      "previousPeriod": "2026-12-21",
-      "verifiedPeriod": "2026-12-22"
+      "period": "2026-12-23",
+      "previousPeriod": "2026-12-22",
+      "verifiedPeriod": "2026-12-23"
     },
     "BCI": {
       "result": "updated",
-      "period": "2026-12-22",
-      "previousPeriod": "2026-12-21",
-      "verifiedPeriod": "2026-12-22"
+      "period": "2026-12-23",
+      "previousPeriod": "2026-12-22",
+      "verifiedPeriod": "2026-12-23"
     },
     "BPI": {
       "result": "updated",
-      "period": "2026-12-22",
-      "previousPeriod": "2026-12-21",
-      "verifiedPeriod": "2026-12-22"
+      "period": "2026-12-23",
+      "previousPeriod": "2026-12-22",
+      "verifiedPeriod": "2026-12-23"
     },
     "BSI": {
       "result": "updated",
-      "period": "2026-12-22",
-      "previousPeriod": "2026-12-21",
-      "verifiedPeriod": "2026-12-22"
+      "period": "2026-12-23",
+      "previousPeriod": "2026-12-22",
+      "verifiedPeriod": "2026-12-23"
     },
     "us": {
       "result": "unchanged",
@@ -39,9 +39,9 @@
       "verifiedPeriod": "2026-11"
     },
     "china": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "黃豆 2026-11 · 鐵礦砂 2026-11",
-      "previousPeriod": "黃豆 2026-10 · 鐵礦砂 2026-10",
+      "previousPeriod": "黃豆 2026-11 · 鐵礦砂 2026-11",
       "verifiedPeriod": "黃豆 2026-11 · 鐵礦砂 2026-11",
       "detail": "黃豆：中國海關／商務部官方轉載 · 鐵礦砂：中國海關／商務部官方轉載"
     },
@@ -124,7 +124,7 @@
       "vesselCount": 38,
       "previousVesselCount": 38,
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對",
-      "temporaryFailureDays": 12
+      "temporaryFailureDays": 13
     },
     "四維航": {
       "result": "unchanged",
