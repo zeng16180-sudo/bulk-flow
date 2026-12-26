@@ -1,29 +1,29 @@
 {
-  "checked": "2026-12-25",
-  "checkedAt": "2026-12-25T13:58:36+08:00",
+  "checked": "2026-12-26",
+  "checkedAt": "2026-12-26T13:50:55+08:00",
   "sources": {
     "BDI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-12-24",
-      "previousPeriod": "2026-12-23",
+      "previousPeriod": "2026-12-24",
       "verifiedPeriod": "2026-12-24"
     },
     "BCI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-12-24",
-      "previousPeriod": "2026-12-23",
+      "previousPeriod": "2026-12-24",
       "verifiedPeriod": "2026-12-24"
     },
     "BPI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-12-24",
-      "previousPeriod": "2026-12-23",
+      "previousPeriod": "2026-12-24",
       "verifiedPeriod": "2026-12-24"
     },
     "BSI": {
-      "result": "updated",
+      "result": "unchanged",
       "period": "2026-12-24",
-      "previousPeriod": "2026-12-23",
+      "previousPeriod": "2026-12-24",
       "verifiedPeriod": "2026-12-24"
     },
     "us": {
@@ -126,7 +126,7 @@
       "vesselCount": 38,
       "previousVesselCount": 38,
       "detail": "官網未標示全船隊基準日，按可讀名冊或分類合計比對",
-      "temporaryFailureDays": 14
+      "temporaryFailureDays": 15
     },
     "四維航": {
       "result": "unchanged",
